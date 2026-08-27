@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-community
+langchain-huggingface
+cassio
+langchain-text-splitters
+langchain-core
+pydantic
+langchain-groq
+wikipedia
+gradio
+python-dotenv
+sentence-transformers
