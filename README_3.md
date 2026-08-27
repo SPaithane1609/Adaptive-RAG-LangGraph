@@ -35,6 +35,8 @@ Built with **LangGraph** for the routing/orchestration logic, **Astra DB (Cassan
 ```
 
 A `RouteQuery` structured-output classifier decides, per question, whether the query is likely answered by the indexed knowledge base (topics: AI agents, prompt engineering, adversarial attacks on LLMs) or should fall back to a live Wikipedia lookup. The chosen source's documents are then passed to the LLM to generate a grounded answer.
+<img width="1892" height="857" alt="MultiAIRAG screenshot" src="https://github.com/user-attachments/assets/e60cf25f-de4f-4dd4-97c3-c5474d4fce56" />
+
 
 ## Features
 
